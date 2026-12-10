@@ -24,7 +24,7 @@ Audit and clean a synthetic e-commerce dataset, measure delivered sales performa
 
 The cleaned file contains 100,000 synthetic orders and 20 columns covering order and customer identifiers, products, prices, quantities, payments, delivery status and location. Order dates span 1 January 2020 to 29 December 2024. The raw demo contains the same original orders plus 30 appended test records. Both CSV files are the supplied versions. Each row represents one order record. The cleaned file has one row per order ID.
 
-Dataset credit goes to Rohit Kumar (rohiteng) for the [Amazon Sales Dataset on Kaggle](https://www.kaggle.com/datasets/rohiteng/amazon-sales-dataset), listed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The raw demo adds test records, and the cleaned file removes them. The project uses Python, pandas, Google Colab and Matplotlib.
+
 
 ## Method and findings
 
