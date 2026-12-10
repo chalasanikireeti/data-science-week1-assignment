@@ -22,9 +22,8 @@ For Week 1, I cleaned a synthetic e-commerce dataset and used the delivered orde
 
 ## Data and tools
 
-The cleaned CSV has 100,000 orders and 20 columns. It covers 1 January 2020 to 29 December 2024 and includes order and customer IDs, products, prices, quantities, payments, status, and location. The raw demo has 30 extra rows added to test the cleaning steps.
+The cleaned CSV has 100,030 orders and 20 columns. It covers 1 January 2020 to 29 December 2024 and includes order and customer IDs, products, prices, quantities, payments, status, and location. The raw demo has 30 extra rows added to test the cleaning steps.
 
-The source is Rohit Kumar’s [Amazon Sales Dataset on Kaggle](https://www.kaggle.com/datasets/rohiteng/amazon-sales-dataset), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). I used Google Colab, Python, pandas, and Matplotlib.
 
 ## What I checked
 
