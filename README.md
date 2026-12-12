@@ -7,6 +7,26 @@
 
 For Week 1, I cleaned a synthetic e-commerce dataset and used the delivered orders to see how sales varied by month, product category, city, and payment method.
 
+## Week 1 tasks
+
+### Task 1 — Data cleaning and validation
+
+I checked for missing values, duplicate orders, invalid dates, and out-of-range numbers. Keeping the first row for each order ID removed 30 appended test records.
+
+[Raw CSV](data/raw/Amazon_dirty_demo.csv) · [Cleaned CSV](data/cleaned/amazon_cleaned.csv) · [Cleaning checks](#what-i-checked)
+
+### Task 2 — Sales analysis and KPIs
+
+I used delivered orders to calculate revenue, order count, average order value, and units sold. I also compared sales by time period, product, and customer ID.
+
+[Python analysis script](notebooks/week1_analysis.py) · [Findings and KPIs](#what-i-found)
+
+### Task 3 — Charts and dashboard
+
+The charts show monthly sales, category revenue, delivered orders by city, and payment mix. The dashboard brings those views together.
+
+[Charts](outputs/charts) · [Dashboard image](outputs/dashboard/sales_dashboard.jpeg) · [Power BI report](https://app.powerbi.com/groups/791be74b-0e7c-41a5-9843-a9b1bfc91e6c/reports/b9716c29-ba2b-4203-a075-bab39ad91c04?ctid=ff335ba2-bb68-489a-bbdd-f49ab4319838&pbi_source=linkShare)
+
 ## Submission files
 
 | Deliverable | File |
