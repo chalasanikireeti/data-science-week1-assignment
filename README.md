@@ -14,7 +14,7 @@ For Week 1, I cleaned a synthetic e-commerce dataset and used the delivered orde
 | Raw dataset with appended cleaning examples | [Amazon_dirty_demo.csv](data/raw/Amazon_dirty_demo.csv) |
 | Cleaned dataset used for analysis | [amazon_cleaned.csv](data/cleaned/amazon_cleaned.csv) |
 | Reproducible analysis | [Python script](notebooks/week1_analysis.py) · [Original Google Colab notebook](https://colab.research.google.com/drive/1ujRhBhA5ki8MtAsE8Ja-c52vx7EOUEft) |
-| Visuals | [Charts](outputs/charts) · [Dashboard](outputs/dashboard/sales_dashboard.jpeg) |
+| Visuals | [Charts](outputs/charts) · [Dashboard](outputs/dashboard/sales_dashboard.jpeg) · [Interactive Power BI report](https://app.powerbi.com/groups/791be74b-0e7c-41a5-9843-a9b1bfc91e6c/reports/b9716c29-ba2b-4203-a075-bab39ad91c04?ctid=ff335ba2-bb68-489a-bbdd-f49ab4319838&pbi_source=linkShare) |
 | Final report | [PDF](reports/final_report.pdf) · [Editable Word report](reports/week1_weintern.docx) |
 | Presentation | [PowerPoint](reports/week1_presentation.pptx) |
 
